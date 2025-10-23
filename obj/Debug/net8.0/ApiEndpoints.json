@@ -1,0 +1,53 @@
+[
+  {
+    "ContainingType": "EjerciciosConAPI.Controllers.AleatoriosController",
+    "Method": "ColorAletorioEnFormatioHexadecimal",
+    "RelativePath": "api/Aleatorios/Color",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjerciciosConAPI.Controllers.AleatoriosController",
+    "Method": "NumeroAleatorio",
+    "RelativePath": "api/Aleatorios/Numero",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjerciciosConAPI.Controllers.AleatoriosController",
+    "Method": "PalabraAleatoriaEnEspanol",
+    "RelativePath": "api/Aleatorios/Palabra",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjerciciosConAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[EjerciciosConAPI.WeatherForecast, EjerciciosConAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
